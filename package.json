@@ -1,0 +1,14 @@
+{
+  "name": "checkpoint-mongoose",
+  "version": "1.0.0",
+  "description": "Checkpoint Mongoose & NodeJS VS MongoDB (GoMyCode)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/validate.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.0.0",
+    "mongoose": "^8.0.0"
+  }
+}
